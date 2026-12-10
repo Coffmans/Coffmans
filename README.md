@@ -107,11 +107,11 @@ I lead developers, documentation specialists, and product teams as **Director of
 ### ✍️ Latest From My Blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Return of Headers to Medium.com](https://medium.com/@coffmans/return-of-headers-to-medium-com-b089f0199c97?source=rss-da6db9ec846b------2)
 - [Revolutionize Your Notion Experience with Notion Saver Extension](https://medium.com/@coffmans/revolutionize-your-notion-experience-with-notion-saver-extension-a32673683583?source=rss-da6db9ec846b------2)
 - [Take Control of Apps on Startup of Windows 11](https://medium.com/@coffmans/take-control-of-apps-on-startup-of-windows-11-5736f3775a37?source=rss-da6db9ec846b------2)
 - [Fighting the Battle of the Bulge Against Windows](https://medium.com/@coffmans/fighting-the-battle-of-the-bulge-against-windows-e2e96a65a0e4?source=rss-da6db9ec846b------2)
 - [Beyond File Explorer: Alternatives for Windows File Explorer](https://medium.com/@coffmans/beyond-file-explorer-alternatives-for-windows-file-explorer-057e4e6b54e3?source=rss-da6db9ec846b------2)
-- [How to Read a Book Without Reading a Book &lpar;Free Alternatives to Blinkist&rpar;](https://medium.com/@coffmans/how-to-read-a-book-without-reading-a-book-free-alternatives-to-blinkist-b93d6ea37c1e?source=rss-da6db9ec846b------2)
 <!-- BLOG-POST-LIST:END -->
 
 ---
