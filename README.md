@@ -35,7 +35,7 @@ I lead developers, documentation specialists, and product teams as **Director of
   <img src="https://skillicons.dev/icons?i=cs,dotnet,c,cpp,powershell,html,css&perline=7" />
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,githubactions,docker,postman,jira,notion,windows,ubuntu&perline=11" />
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github,githubactions,docker,postman,notion,windows,ubuntu&perline=11" />
 </p>
 
 <details>
