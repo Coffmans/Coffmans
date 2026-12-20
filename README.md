@@ -95,7 +95,7 @@ I lead developers, documentation specialists, and product teams as **Director of
       <a href="https://github.com/Coffmans/TagDisplay"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=TagDisplay&theme=transparent&hide_border=true&title_color=239120&icon_color=239120" /></a>
     </td>
     <td width="50%">
-      <a href="https://github.com/Coffmans/post-scheduler"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=Post-Scheduler&theme=transparent&hide_border=true&title_color=239120&icon_color=239120" /></a>
+      <a href="https://github.com/Coffmans/post-scheduler"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=Post-Scheduler&theme=transparent&hide_border=true&title_color=239120" /></a>
     </td>
   </tr>
 </table>
