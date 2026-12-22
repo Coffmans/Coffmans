@@ -102,7 +102,9 @@ I lead developers, documentation specialists, and product teams as **Director of
     <td width="50%">
       <a href="https://github.com/Coffmans/SimpleIPScan"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=SimpleIPScan&theme=transparent&hide_border=true&title_color=239120&icon_color=239120" /></a>
     </td>
-
+    <td width="50%">
+      <a href="https://github.com/Coffmans/FileRedirector"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=FileRedirector&theme=transparent&hide_border=true&title_color=239120&icon_color=239120" /></a>
+    </td>
   </tr>  
 </table>
 
