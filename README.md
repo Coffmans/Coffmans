@@ -12,7 +12,6 @@
   <a href="https://www.medium.com/@coffmans"><img src="https://img.shields.io/badge/Medium-000?style=for-the-badge&logo=medium&logoColor=fff" /></a>
   <a href="https://dev.to/coffmans"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=fff" /></a>
   <a href="https://x.com/NUHuskerz"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=fff" /></a>
-  <a href="https://coffmans.gumroad.com/"><img src="https://img.shields.io/badge/Gumroad-36A9AE?style=for-the-badge&logo=gumroad&logoColor=fff" /></a>
 </p>
 
 ---
