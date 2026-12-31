@@ -83,29 +83,35 @@ I lead developers, documentation specialists, and product teams as **Director of
 
 <table>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/Coffmans/TotalTagger"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=TotalTagger&theme=transparent&hide_border=true&title_color=239120&icon_color=239120" /></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Coffmans/TotalTagger"><b>TotalTagger</b></a><br />
+      Finds and fixes tags across a whole music library, using online music services.
     </td>
-    <td width="50%">
-      <a href="https://github.com/Coffmans/WhatsTheWeather"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=WhatsTheWeather&theme=transparent&hide_border=true&title_color=239120&icon_color=239120" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/Coffmans/TagDisplay"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=TagDisplay&theme=transparent&hide_border=true&title_color=239120&icon_color=239120" /></a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/Coffmans/post-scheduler"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=Post-Scheduler&theme=transparent&hide_border=true&title_color=239120" /></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Coffmans/WhatsTheWeather"><b>WhatsTheWeather</b></a><br />
+      Shows current temperature for a US zip code. Supports 6 weather providers.
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/Coffmans/SimpleIPScan"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=SimpleIPScan&theme=transparent&hide_border=true&title_color=239120&icon_color=239120" /></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Coffmans/TagDisplay"><b>TagDisplay</b></a><br />
+      Small desktop utility for viewing metadata inside audio files.
     </td>
-    <td width="50%">
-      <a href="https://github.com/Coffmans/FileRedirector"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Coffmans&repo=FileRedirector&theme=transparent&hide_border=true&title_color=239120&icon_color=239120" /></a>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Coffmans/post-scheduler"><b>Post Scheduler</b></a><br />
+      Schedules posts for Mastodon, Bluesky, Tumblr and Threads from your browser.
     </td>
-  </tr>  
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Coffmans/SimpleIPScan"><b>SimpleIPScan</b></a><br />
+      Scans an IP range and shows the status, name and ping time of each device.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Coffmans/FileRedirector"><b>FileRedirector</b></a><br />
+      Monitors source locations and copies files to multiple destinations, using Akka.NET.
+    </td>
+  </tr>
 </table>
 
 <!-- TIP: drop a GIF of each app in action under its card (e.g. ![TotalTagger demo](assets/totaltagger.gif)) — it's the single biggest visual upgrade you can make. -->
