@@ -10,8 +10,6 @@
   <a href="https://www.linkedin.com/in/shawncoffman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=fff" /></a>
   <a href="https://fosstodon.org/@Coffmans"><img src="https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=fff" /></a>
   <a href="https://www.medium.com/@coffmans"><img src="https://img.shields.io/badge/Medium-000?style=for-the-badge&logo=medium&logoColor=fff" /></a>
-  <a href="https://dev.to/coffmans"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=fff" /></a>
-  <a href="https://x.com/NUHuskerz"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=fff" /></a>
 </p>
 
 ---
